@@ -1,0 +1,14 @@
+/Users/macbookpro/Desktop/csharp/adeola/bin/Debug/net8.0/adeola
+/Users/macbookpro/Desktop/csharp/adeola/bin/Debug/net8.0/adeola.deps.json
+/Users/macbookpro/Desktop/csharp/adeola/bin/Debug/net8.0/adeola.runtimeconfig.json
+/Users/macbookpro/Desktop/csharp/adeola/bin/Debug/net8.0/adeola.dll
+/Users/macbookpro/Desktop/csharp/adeola/bin/Debug/net8.0/adeola.pdb
+/Users/macbookpro/Desktop/csharp/adeola/obj/Debug/net8.0/adeola.GeneratedMSBuildEditorConfig.editorconfig
+/Users/macbookpro/Desktop/csharp/adeola/obj/Debug/net8.0/adeola.AssemblyInfoInputs.cache
+/Users/macbookpro/Desktop/csharp/adeola/obj/Debug/net8.0/adeola.AssemblyInfo.cs
+/Users/macbookpro/Desktop/csharp/adeola/obj/Debug/net8.0/adeola.csproj.CoreCompileInputs.cache
+/Users/macbookpro/Desktop/csharp/adeola/obj/Debug/net8.0/adeola.dll
+/Users/macbookpro/Desktop/csharp/adeola/obj/Debug/net8.0/refint/adeola.dll
+/Users/macbookpro/Desktop/csharp/adeola/obj/Debug/net8.0/adeola.pdb
+/Users/macbookpro/Desktop/csharp/adeola/obj/Debug/net8.0/adeola.genruntimeconfig.cache
+/Users/macbookpro/Desktop/csharp/adeola/obj/Debug/net8.0/ref/adeola.dll
